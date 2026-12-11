@@ -1,0 +1,9 @@
+Name,ID,Group,Gender,Age,Smoker,Results
+Irha,103421,Treatment,Female,19,No,Showed improvement
+Sana,103422,Treatment,Female,32,Yes,Showed improvement
+Sami,103423,Treatment,Male,35,Yes,Showed improvement
+Yusuf,103424,Placebo,Male,17,Yes,No improvement
+Dawood,103425,Treatment,Male,34,No,No improvement
+Asiya,103426,Placebo,Female,15,Yes,No improvement
+Khawla,103427,Placebo,Female,25,No,Showed improvement
+Ibrahim,103428,Placebo,Male,29,No,Showed improvement
